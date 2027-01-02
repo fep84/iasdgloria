@@ -1,0 +1,107 @@
+{
+    "trimestre": "2027-01",
+    "titulo": "Cristo: O Personagem central das profecias",
+    "capa": "licoes/2027-01/capa.jpg",
+    "link": "https://sabbath-school.adventech.io/pt/2027-01-cq",
+    "automatico": true,
+    "capa_pendente": false,
+    "topo": "licoes/2027-01/topo.jpg",
+    "cor": "#922C24",
+    "cor_escura": "#721811",
+    "topo_pendente": false,
+    "pendentes": [],
+    "licoes": {
+        "02/01/2027": {
+            "numero": "1",
+            "tema": "O propósito da profecia",
+            "capa": "licoes/2027-01/01.jpg",
+            "link": "https://sabbath-school.adventech.io/pt/2027-01-cq/01/01",
+            "id": "01"
+        },
+        "09/01/2027": {
+            "numero": "2",
+            "tema": "Decifrando as profecias",
+            "capa": "licoes/2027-01/02.jpg",
+            "link": "https://sabbath-school.adventech.io/pt/2027-01-cq/02/01",
+            "id": "02"
+        },
+        "16/01/2027": {
+            "numero": "3",
+            "tema": "O dilema do profeta",
+            "capa": "licoes/2027-01/03.jpg",
+            "link": "https://sabbath-school.adventech.io/pt/2027-01-cq/03/01",
+            "id": "03"
+        },
+        "23/01/2027": {
+            "numero": "4",
+            "tema": "Problemas na igreja",
+            "capa": "licoes/2027-01/04.jpg",
+            "link": "https://sabbath-school.adventech.io/pt/2027-01-cq/04/01",
+            "id": "04"
+        },
+        "30/01/2027": {
+            "numero": "5",
+            "tema": "Lidando com a incerteza",
+            "capa": "licoes/2027-01/05.jpg",
+            "link": "https://sabbath-school.adventech.io/pt/2027-01-cq/05/01",
+            "id": "05"
+        },
+        "06/02/2027": {
+            "numero": "6",
+            "tema": "O princípio dia-ano",
+            "capa": "licoes/2027-01/06.jpg",
+            "link": "https://sabbath-school.adventech.io/pt/2027-01-cq/06/01",
+            "id": "06"
+        },
+        "13/02/2027": {
+            "numero": "7",
+            "tema": "Jesus no tempo exato",
+            "capa": "licoes/2027-01/07.jpg",
+            "link": "https://sabbath-school.adventech.io/pt/2027-01-cq/07/01",
+            "id": "07"
+        },
+        "20/02/2027": {
+            "numero": "8",
+            "tema": "Jesus organiza tudo",
+            "capa": "licoes/2027-01/08.jpg",
+            "link": "https://sabbath-school.adventech.io/pt/2027-01-cq/08/01",
+            "id": "08"
+        },
+        "27/02/2027": {
+            "numero": "9",
+            "tema": "Revelação de Jesus Cristo",
+            "capa": "licoes/2027-01/09.jpg",
+            "link": "https://sabbath-school.adventech.io/pt/2027-01-cq/09/01",
+            "id": "09"
+        },
+        "06/03/2027": {
+            "numero": "10",
+            "tema": "Jesus e as sete igrejas",
+            "capa": "licoes/2027-01/10.jpg",
+            "link": "https://sabbath-school.adventech.io/pt/2027-01-cq/10/01",
+            "id": "10"
+        },
+        "13/03/2027": {
+            "numero": "11",
+            "tema": "Jesus e os sete selos",
+            "capa": "licoes/2027-01/11.jpg",
+            "link": "https://sabbath-school.adventech.io/pt/2027-01-cq/11/01",
+            "id": "11"
+        },
+        "20/03/2027": {
+            "numero": "12",
+            "tema": "Jesus e as sete trombetas",
+            "capa": "licoes/2027-01/12.jpg",
+            "link": "https://sabbath-school.adventech.io/pt/2027-01-cq/12/01",
+            "id": "12"
+        },
+        "27/03/2027": {
+            "numero": "13",
+            "tema": "Jesus, o Rei vencedor",
+            "capa": "licoes/2027-01/13.jpg",
+            "link": "https://sabbath-school.adventech.io/pt/2027-01-cq/13/01",
+            "id": "13"
+        }
+    },
+    "cor_destaque": "#C64C69"
+}

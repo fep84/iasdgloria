@@ -317,7 +317,9 @@
             ops.push(`<option value="${a}-${t}">${t + 1}º trimestre de ${a}</option>`);
         }
         sel.innerHTML = ops.join('');
-        sel.value = `${ano}-${tri}`;
+        // Abre no trimestre do próximo sábado: na última semana do trimestre já mostra o novo
+        const ps = new Date(h); ps.setDate(ps.getDate() + ((6 - ps.getDay() + 7) % 7));
+        sel.value = `${ps.getFullYear()}-${Math.floor(ps.getMonth() / 3)}`;
     }
 
     function opcoesProfessor(selecionado) {

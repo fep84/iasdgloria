@@ -268,9 +268,10 @@
 
     function popularTrimestres() {
         const sel = document.getElementById('trimestre');
-        const h = hoje(), ano = h.getFullYear(), tri = Math.floor(h.getMonth() / 3);
+        // Abre no trimestre do próximo sábado: na última semana do ano já mostra o trimestre novo
+        const h = proximoSabado(), ano = h.getFullYear(), tri = Math.floor(h.getMonth() / 3);
         // Trimestre atual, o próximo e qualquer outro que já tenha aulas
-        const chaves = new Set([`${ano}-${tri}`, tri === 3 ? `${ano + 1}-0` : `${ano}-${tri + 1}`]);
+        const hj = hoje(), chaves = new Set([`${hj.getFullYear()}-${Math.floor(hj.getMonth() / 3)}`, `${ano}-${tri}`, tri === 3 ? `${ano + 1}-0` : `${ano}-${tri + 1}`]);
         Object.keys(dados.escalaData).forEach(s => { const d = parse(s); chaves.add(`${d.getFullYear()}-${Math.floor(d.getMonth() / 3)}`); });
         const ordenadas = [...chaves].sort((a, b) => { const [a1, t1] = a.split('-').map(Number), [a2, t2] = b.split('-').map(Number); return a1 - a2 || t1 - t2; });
         sel.innerHTML = ordenadas.map(k => { const [a, t] = k.split('-').map(Number); return `<option value="${k}">${t + 1}º trimestre de ${a}</option>`; }).join('');
